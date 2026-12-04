@@ -20,9 +20,18 @@ h2 {
 }
 
 img {
-    width: 40%;
+    width: 30%;
     height: auto;
     border: solid 3px black;
+    background-color: white;
     display: block;
+    margin: 20px auto;
+}
+
+p {
+    color: #ffffff;
+    text-align: center;
+    line-height: 1.6;
+    width: 60%;
     margin: 20px auto;
 }
