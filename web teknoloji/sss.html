@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karanlık Konağı - SSS ve Rezervasyon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="ust-bar">
+        <h1 class="serit">KARANLIK <span>KONAĞI</span></h1>
+        <nav>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="hakkimizda.html">Hakkımızda</a>
+            <a href="galeri.html">Galeri</a>
+            <a class="aktif" href="sss.html">SSS ve Rezervasyon</a>
+            <a href="iletisim.html">İletişim</a>
+        </nav>
+    </header>
+
+    <main class="icerik">
+        <p class="giris-metin">Rezervasyonlar bu sayfadaki kayıt formu üzerinden ön talep olarak alınır; seans saatinden 15 dakika önce girişte bulunmanız gerekir.</p>
+
+        <form action="iletisim.html" method="get">
+            <label for="adsoyad">Ad Soyad</label>
+            <input type="text" id="adsoyad" name="adsoyad" required>
+
+            <label for="eposta">E-posta</label>
+            <input type="email" id="eposta" name="eposta" required>
+
+            <label for="tarih">Tarih</label>
+            <input type="date" id="tarih" name="tarih" required>
+
+            <label for="oda">Senaryo</label>
+            <select id="oda" name="oda">
+                <option value="korku-evi">Korku Evi (60 dk)</option>
+                <option value="bodrum">Bodrum Arşivi (50 dk)</option>
+                <option value="tunel">Kayıp Tünel (60 dk)</option>
+            </select>
+
+            <div class="radio-grup">
+                <span>Kişi Sayısı</span>
+                <label><input type="radio" name="kisi" value="2-3" checked> 2-3</label>
+                <label><input type="radio" name="kisi" value="4-5"> 4-5</label>
+                <label><input type="radio" name="kisi" value="6"> 6</label>
+            </div>
+
+            <input type="submit" value="Rezervasyon Talebi Gönder">
+        </form>
+    </main>
+
+    <footer>
+        Karanlık Konağı Korku Evi - Web Teknolojileri Dönem Projesi
+    </footer>
+</body>
+</html>
