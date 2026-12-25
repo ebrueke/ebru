@@ -1,39 +1,190 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
-    background-color: #1e62d0;
-    font-family: 'Verdana', sans-serif;
     margin: 0;
     padding: 0;
+    font-family: Verdana, sans-serif;
+    background-color: #080808;
+    color: #f2f2f2;
+    line-height: 1.5;
+}
+
+/* Üst şerit ve koyu gri navigasyon */
+.ust-bar {
+    background-color: #161616;
+    border-bottom: 1px solid #2b2b2b;
+    padding: 14px 36px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
 }
 
 .serit {
-    background-color: #d9c37f;
-    color: #2c481e;
-    text-align: center;
-    padding: 15px 0;
     margin: 0;
-}
-
-h2 {
-    color: #111111;
-    text-align: center;
-    margin-top: 25px;
-}
-
-img {
-    width: 30%;
-    height: auto;
-    border: solid 8px black;
-    background-color: white;
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-    border-radius: 10%;
-}
-
-p {
+    font-size: 24px;
+    letter-spacing: 2px;
     color: #ffffff;
+    text-transform: uppercase;
+}
+
+.serit span {
+    color: #c81e1e;
+}
+
+nav {
+    background-color: #222222;
+    padding: 8px 14px;
+    border-radius: 4px;
+}
+
+nav a {
+    color: #e5e5e5;
+    text-decoration: none;
+    margin: 0 10px;
+    padding: 6px 4px;
+    font-size: 14px;
+    display: inline-block;
+    border-bottom: 2px solid transparent;
+}
+
+nav a:hover,
+nav a.aktif {
+    color: #ffffff;
+    border-bottom: 2px solid #c81e1e;
+}
+
+/* Ana içerik alanı */
+.icerik {
+    width: 92%;
+    max-width: 1200px;
+    margin: 36px auto;
+}
+
+.giris-metin {
     text-align: center;
-    line-height: 1.6;
-    width: 60%;
-    margin: 20px auto;
+    max-width: 780px;
+    margin: 0 auto 32px auto;
+    color: #d6d6d6;
+}
+
+/* Referans görseldeki 3'lü kırmızı çerçeveli kart yapısı */
+.kart-grubu {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.kart {
+    flex: 1 1 300px;
+    max-width: 380px;
+    text-align: center;
+}
+
+.kart h2,
+.kart h3 {
+    margin: 0 0 14px 0;
+    font-size: 18px;
+    letter-spacing: 1px;
+    color: #ffffff;
+    text-transform: uppercase;
+}
+
+.kart img {
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+    display: block;
+    border: 3px solid #c81e1e;
+    background-color: #141414;
+}
+
+.kart p {
+    margin: 14px 0 0 0;
+    font-size: 14px;
+    color: #d8d8d8;
+}
+
+/* Tablo ve form (diğer sayfalarda tutarlılık için) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 24px 0;
+    background-color: #121212;
+}
+
+th, td {
+    border: 1px solid #333333;
+    padding: 10px 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #242424;
+    color: #ffffff;
+}
+
+form label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="date"],
+form select {
+    width: 100%;
+    padding: 9px;
+    background-color: #121212;
+    color: #ffffff;
+    border: 1px solid #4a4a4a;
+    border-radius: 4px;
+}
+
+.radio-grup {
+    margin-top: 12px;
+}
+
+.radio-grup label {
+    display: inline-block;
+    margin-right: 16px;
+    font-weight: normal;
+}
+
+form input[type="submit"] {
+    margin-top: 18px;
+    padding: 10px 22px;
+    background-color: #c81e1e;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+form input[type="submit"]:hover {
+    background-color: #a11616;
+}
+
+.harita-kutu iframe {
+    width: 100%;
+    height: 380px;
+    border: 2px solid #c81e1e;
+}
+
+footer {
+    background-color: #161616;
+    color: #aaaaaa;
+    text-align: center;
+    padding: 14px;
+    margin-top: 48px;
+    font-size: 13px;
+    border-top: 1px solid #2b2b2b;
 }
